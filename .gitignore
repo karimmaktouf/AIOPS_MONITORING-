@@ -1,0 +1,21 @@
+# Environnements virtuels
+.venv/
+env/
+venv/
+
+# caches Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# modèles / backups lourds
+*.pkl
+*.backup
+
+# fichiers générés localement
+latest_decision.json
+*.log
+
+# secrets locaux
+*.env
