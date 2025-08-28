@@ -61,7 +61,6 @@ This project successfully shifted monitoring practices from **reactive** to **pr
 
 Overall, the system demonstrates how **AI can revolutionize DevOps monitoring**, turning raw data into meaningful insights for smarter operations.  
 
--  
 
 
 
